@@ -1,13 +1,38 @@
-# Matheus Fonseca
 
-Senior Product Designer based in Rio de Janeiro, Brazil.
+# Fonseca 👋  
+**Product Designer (UX/UI) • Web3 • Fintech**
 
-I work with startup teams on digital products, from user research to interaction design. My projects include tools for monitoring liquidity, prediction markets and telemedicine.
+I design **end-to-end digital products** for complex systems — turning crypto, finance, and data-heavy flows into **clear, shippable experiences**.
 
-[Portfolio](https://fonseca.studio/) · [LinkedIn](https://www.linkedin.com/in/maths-fonseca/) · [Email](mailto:fonsecaa.design@gmail.com)
+I work very close to engineers, caring about **feasibility, handoff, edge cases, and velocity**, not just visuals.
 
-## Selected work
+---
 
-- [Transparent.space](https://fonseca.studio/project-transparent-space.html) — Checking liquidity agreements in a single dashboard.
-- [Unimed Seguros](https://fonseca.studio/project-unimed-seguros.html) — Guiding patients through their first video appointment.
-- [Hedgehog](https://fonseca.studio/project-hedgehog-product.html) — Designing five-minute prediction rounds for first-time participants.
+### What I bring to the table
+- 🧠 Product thinking + strong UX fundamentals  
+- ✨ Clean UI & interaction craft  
+- 🧩 Design systems that scale with code  
+- 🔗 Real experience with **Web3 / DeFi products**
+- 🚀 Fast shipping with feedback loops (hackathons & startups)
+
+---
+
+### Highlights
+- 🏆 ETHSamba Hackathon Winner** & **BlockchainRio Champion
+- 🌍 International experience (EU + LATAM)  
+- 🚀 Strong at balancing **quality vs time-to-market**
+- 🤝 Close collaboration with product & engineering teams
+
+---
+
+### Want to build something together?
+If you’re working on **Web3, fintech, or complex products** and care about **good UX + real users**, let’s talk.
+
+📩 DM me on LinkedIn or drop me an email.
+
+---
+
+## Let’s connect
+- 💼 LinkedIn: https://www.linkedin.com/in/maths-fonseca/
+- 🎨 Portfolio / Behance: https://fonseca.studio/
+
